@@ -62,4 +62,5 @@ Model performance is evaluated using:
 
 ---
 
-
+## Website for Blog Report
+https://medium.com/@mrunaldalvi3798/airline-delay-prediction-using-flight-and-weather-data-4eb4dca6f21a
